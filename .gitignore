@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+
+# Build outputs
+dist/
+dist-electron/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# SQLite databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.Python
+*.so
+
+# Electron
+out/
+.webpack/
+
+# Misc
+.cache/
+temp/
+tmp/
+tools/tests/config.local.json
+

@@ -1,0 +1,9 @@
+{
+  "backendUrl": "http://127.0.0.1:8787",
+  "uiaUrl": "http://127.0.0.1:7091",
+  "ssimThresholdGlobal": 0.93,
+  "ssimThresholdRoi": 0.89,
+  "intent": "click 'Search'",
+  "roi": { "x": 100, "y": 80, "w": 300, "h": 120 }
+}
+
